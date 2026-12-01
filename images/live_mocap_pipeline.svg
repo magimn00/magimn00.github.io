@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+  <title id="t">Live motion capture pipeline</title>
+  <desc id="d">Vicon cameras feed Shogun Live, which streams the skeleton into Unity. Unity retargets the Shogun skeleton through the Humanoid system onto a Character Creator character. A Quest headset adds head, eye, and hand tracking, and a virtual agent reacts to the user.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9A7B4F"/>
+    </marker>
+    <style>
+      .box{fill:#FBF8F3;stroke:#B9A88E;stroke-width:1.5}
+      .unity{fill:none;stroke:#9A7B4F;stroke-width:1.5;stroke-dasharray:6 5}
+      .h{font:500 21px 'Work Sans','Segoe UI',Helvetica,Arial,sans-serif;fill:#221F1B}
+      .s{font:400 15px 'Work Sans','Segoe UI',Helvetica,Arial,sans-serif;fill:#6C655A}
+      .k{font:500 12.5px 'Work Sans','Segoe UI',Helvetica,Arial,sans-serif;fill:#9A7B4F;letter-spacing:2.5px}
+      .ln{stroke:#9A7B4F;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="800" height="600" fill="#F3EDE3"/>
+
+  <text class="k" x="40" y="52">CAPTURE</text>
+  <rect class="box" x="40" y="70" width="320" height="86" rx="4"/>
+  <text class="h" x="62" y="106">Vicon cameras</text>
+  <text class="s" x="62" y="134">optical full-body capture</text>
+  <rect class="box" x="440" y="70" width="320" height="86" rx="4"/>
+  <text class="h" x="462" y="106">Shogun Live</text>
+  <text class="s" x="462" y="134">solves and streams the skeleton</text>
+  <path class="ln" d="M360,113 H432" marker-end="url(#a)"/>
+
+  <path class="ln" d="M600,156 V214" marker-end="url(#a)"/>
+
+  <rect class="unity" x="24" y="222" width="752" height="170" rx="6"/>
+  <text class="k" x="40" y="250">UNITY 6 · MY EDITOR TOOLS</text>
+  <rect class="box" x="40" y="268" width="216" height="100" rx="4"/>
+  <text class="h" x="58" y="304">Shogun skeleton</text>
+  <text class="s" x="58" y="332">driven directly,</text>
+  <text class="s" x="58" y="352">no mismatched skins</text>
+  <rect class="box" x="292" y="268" width="216" height="100" rx="4"/>
+  <text class="h" x="310" y="304">Humanoid retarget</text>
+  <text class="s" x="310" y="332">per-joint alignment</text>
+  <text class="s" x="310" y="352">check and report</text>
+  <rect class="box" x="544" y="268" width="216" height="100" rx="4"/>
+  <text class="h" x="562" y="304">CC5 character</text>
+  <text class="s" x="562" y="332">user's tracked body</text>
+  <text class="s" x="562" y="352">in the VR scene</text>
+  <path class="ln" d="M256,318 H284" marker-end="url(#a)"/>
+  <path class="ln" d="M508,318 H536" marker-end="url(#a)"/>
+
+  <text class="k" x="40" y="440">IN THE HEADSET</text>
+  <rect class="box" x="40" y="458" width="320" height="100" rx="4"/>
+  <text class="h" x="62" y="494">Meta Quest</text>
+  <text class="s" x="62" y="522">head, eye, and hand tracking</text>
+  <rect class="box" x="440" y="458" width="320" height="100" rx="4"/>
+  <text class="h" x="462" y="494">Virtual agent</text>
+  <text class="s" x="462" y="522">reacts to gaze, distance,</text>
+  <text class="s" x="462" y="542">and gestures</text>
+  <path class="ln" d="M360,508 H432" marker-end="url(#a)"/>
+  <path class="ln" d="M652,392 V450" marker-end="url(#a)"/>
+</svg>

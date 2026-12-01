@@ -63,7 +63,7 @@ html, body { margin:0; padding:0; background:#F7F3EC; }
   header>div{height:auto!important;padding:14px 20px 10px!important;flex-direction:column!important;align-items:flex-start!important;gap:8px!important;}
   header nav{gap:2px 20px!important;width:100%!important;}
   header nav a{font-size:13px!important;letter-spacing:.12em!important;padding:11px 0!important;min-height:44px!important;display:flex!important;align-items:center!important;}
-  main section>div,main>div,footer>div{padding-left:20px!important;padding-right:20px!important;}
+  main section>div,main>div,main>article>div,footer>div{padding-left:20px!important;padding-right:20px!important;}
   main section{padding-top:40px!important;padding-bottom:40px!important;}
   main h1{font-size:clamp(30px,8.4vw,42px)!important;line-height:1.06!important;}
   img[data-sway]{display:none!important;}
@@ -79,5 +79,10 @@ html, body { margin:0; padding:0; background:#F7F3EC; }
   a[href^="mailto:"]{word-break:break-word;}
 }
 @media (max-width:480px){
-  header>div,main section>div,main>div,footer>div{padding-left:16px!important;padding-right:16px!important;}
+  header>div,main section>div,main>div,main>article>div,footer>div{padding-left:16px!important;padding-right:16px!important;}
 }
+
+/* case-study cards */
+[data-card] img { transition: transform .6s ease; }
+[data-card]:hover img, [data-card]:focus-visible img { transform: scale(1.025); }
+[data-card]:hover h3 { color: #7C6039 !important; }

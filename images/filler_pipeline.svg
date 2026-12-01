@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-labelledby="t d">
+  <title id="t">Context-aware filler pipeline</title>
+  <desc id="d">The user's speech is transcribed and its intent is classified. A matching filler clip plays at once while the language model writes an answer that continues from the end of the filler. The answer is voiced and lip-synced on the agent.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9A7B4F"/>
+    </marker>
+    <style>
+      .box{fill:#FBF8F3;stroke:#B9A88E;stroke-width:1.5}
+      .hl{fill:#FBF8F3;stroke:#9A7B4F;stroke-width:2}
+      .h{font:500 19px 'Work Sans','Segoe UI',Helvetica,Arial,sans-serif;fill:#221F1B}
+      .s{font:400 14px 'Work Sans','Segoe UI',Helvetica,Arial,sans-serif;fill:#6C655A}
+      .k{font:500 12px 'Work Sans','Segoe UI',Helvetica,Arial,sans-serif;fill:#9A7B4F;letter-spacing:2.5px}
+      .ln{stroke:#9A7B4F;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="1000" height="330" fill="#F3EDE3"/>
+
+  <rect class="box" x="24" y="120" width="170" height="90" rx="4"/>
+  <text class="h" x="42" y="157">User speaks</text>
+  <text class="s" x="42" y="183">Whisper transcribes</text>
+
+  <rect class="box" x="234" y="120" width="170" height="90" rx="4"/>
+  <text class="h" x="252" y="157">Classify</text>
+  <text class="s" x="252" y="183">intent of the turn</text>
+
+  <text class="k" x="446" y="42">AT ONCE</text>
+  <rect class="hl" x="446" y="56" width="260" height="90" rx="4"/>
+  <text class="h" x="464" y="93">Play a fitting filler</text>
+  <text class="s" x="464" y="119">from 25 animated clips</text>
+
+  <text class="k" x="446" y="184">IN PARALLEL</text>
+  <rect class="hl" x="446" y="198" width="260" height="90" rx="4"/>
+  <text class="h" x="464" y="235">LLM writes the answer</text>
+  <text class="s" x="464" y="261">continuing from the filler</text>
+
+  <rect class="box" x="776" y="120" width="200" height="90" rx="4"/>
+  <text class="h" x="794" y="157">Agent answers</text>
+  <text class="s" x="794" y="183">voice and lip-sync</text>
+
+  <path class="ln" d="M194,165 H226" marker-end="url(#a)"/>
+  <path class="ln" d="M404,165 H422 V101 H438" marker-end="url(#a)"/>
+  <path class="ln" d="M422,165 V243 H438" marker-end="url(#a)"/>
+  <path class="ln" d="M706,101 H740 V165 H768" marker-end="url(#a)"/>
+  <path class="ln" d="M706,243 H740 V165" />
+  <text class="s" x="24" y="314">The filler covers the wait, and the answer picks up where the filler stops, so the two read as one turn.</text>
+</svg>
